@@ -118,11 +118,9 @@
     </a>
 </p>
 
-<!-- Enable after running achievements.yml
 <p align="center">
     <img src="./metrics.achievements.svg" alt="GitHub Metrics Achievements" />
 </p>
--->
 
 <p align="center">
     <a href="https://app.hackthebox.com/users/1277305">
