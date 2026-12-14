@@ -1,18 +1,17 @@
-
 <h1 align="center">Artem Tulupov</h1>
 
 <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=00ADD8&center=true&vCenter=true&width=750&lines=Software+Engineer;Engineering+Team+Lead;Distributed+Systems+%26+Storage;Software+Architecture;Machine+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=00ADD8&center=true&vCenter=true&width=750&lines=Software+Engineer;Engineering+Team+Lead;Distributed+Systems+%26+Storage;Software+Architecture;Machine+Learning" alt="Typing SVG" />
 </p>
 
 <p align="center">
-    <a href="https://github.com/s39f4lt?tab=followers">
-        <img src="https://img.shields.io/github/followers/s39f4lt?style=flat-square&logo=github&logoColor=00ADD8&labelColor=161B22&color=00ADD8" alt="Followers" />
-    </a>
-    <a href="https://github.com/s39f4lt?tab=repositories">
-        <img src="https://img.shields.io/github/stars/s39f4lt?style=flat-square&logo=github&logoColor=00ADD8&labelColor=161B22&color=00ADD8" alt="Stars" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=s39f4lt&style=flat-square&color=00ADD8&label=Profile+Views" alt="Profile Views" />
+  <a href="https://github.com/s39f4lt?tab=followers">
+    <img src="https://img.shields.io/github/followers/s39f4lt?style=flat-square&logo=github&logoColor=00ADD8&labelColor=161B22&color=00ADD8" alt="Followers" />
+  </a>
+  <a href="https://github.com/s39f4lt?tab=repositories">
+    <img src="https://img.shields.io/github/stars/s39f4lt?style=flat-square&logo=github&logoColor=00ADD8&labelColor=161B22&color=00ADD8" alt="Stars" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=s39f4lt&style=flat-square&color=00ADD8&label=Profile+Views" alt="Profile Views" />
 </p>
 
 ## About Me
@@ -33,190 +32,190 @@
 
 **Programming Languages**
 
-![Go](https://img.shields.io/badge/Go-161B22?style=flat-square&logo=go&logoColor=00ADD8)
-![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=00ADD8)
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=00ADD8)
-![Lua](https://img.shields.io/badge/Lua-161B22?style=flat-square&logo=lua&logoColor=00ADD8)
-![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=00ADD8)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=00ADD8)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=00ADD8)
-![Groovy](https://img.shields.io/badge/Groovy-161B22?style=flat-square&logo=apachegroovy&logoColor=00ADD8)
-![Bash](https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=00ADD8)
-![Assembly](https://img.shields.io/badge/Assembly-161B22?style=flat-square&logoColor=00ADD8)
-![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square&logoColor=00ADD8)
+<p>
+  <img width="42" src="./assets/icons/go.svg" title="Go" alt="Go" />
+  <img width="42" src="./assets/icons/java.svg" title="Java" alt="Java" />
+  <img width="42" src="./assets/icons/python.svg" title="Python" alt="Python" />
+  <img width="42" src="./assets/icons/lua.svg" title="Lua" alt="Lua" />
+  <img width="42" src="./assets/icons/c.svg" title="C" alt="C" />
+  <img width="42" src="./assets/icons/javascript.svg" title="JavaScript" alt="JavaScript" />
+  <img width="42" src="./assets/icons/typescript.svg" title="TypeScript" alt="TypeScript" />
+  <img width="42" src="./assets/icons/groovy.svg" title="Groovy" alt="Groovy" />
+  <img width="42" src="./assets/icons/bash.svg" title="Bash" alt="Bash" />
+  <img width="42" src="./assets/icons/assembly.svg" title="Assembly" alt="Assembly" />
+  <img width="42" src="./assets/icons/sql.svg" title="SQL" alt="SQL" />
+</p>
 
 **Backend & Web**
 
-![Spring](https://img.shields.io/badge/Spring-161B22?style=flat-square&logo=spring&logoColor=00ADD8)
-![Java EE](https://img.shields.io/badge/Java_EE-161B22?style=flat-square&logo=openjdk&logoColor=00ADD8)
-![AngularJS](https://img.shields.io/badge/AngularJS-161B22?style=flat-square&logo=angular&logoColor=00ADD8)
-![Svelte](https://img.shields.io/badge/Svelte-161B22?style=flat-square&logo=svelte&logoColor=00ADD8)
-![HTML](https://img.shields.io/badge/HTML-161B22?style=flat-square&logo=html5&logoColor=00ADD8)
-![CSS](https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css&logoColor=00ADD8)
-![REST](https://img.shields.io/badge/REST-161B22?style=flat-square)
-![SOAP](https://img.shields.io/badge/SOAP-161B22?style=flat-square)
-![Protobuf](https://img.shields.io/badge/Protobuf-161B22?style=flat-square)
+<p>
+  <img width="42" src="./assets/icons/spring.svg" title="Spring Framework" alt="Spring" />
+  <img width="42" src="./assets/icons/java-ee.svg" title="Java EE" alt="Java EE" />
+  <img width="42" src="./assets/icons/angularjs.svg" title="AngularJS" alt="AngularJS" />
+  <img width="42" src="./assets/icons/svelte.svg" title="Svelte" alt="Svelte" />
+  <img width="42" src="./assets/icons/html.svg" title="HTML" alt="HTML" />
+  <img width="42" src="./assets/icons/css.svg" title="CSS" alt="CSS" />
+  <img width="42" src="./assets/icons/rest.svg" title="REST API" alt="REST" />
+  <img width="42" src="./assets/icons/soap.svg" title="SOAP" alt="SOAP" />
+  <img width="42" src="./assets/icons/protobuf.svg" title="Protocol Buffers" alt="Protobuf" />
+</p>
 
 **Databases, Storage & Messaging**
 
-![Tarantool](https://img.shields.io/badge/Tarantool-161B22?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=00ADD8)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-161B22?style=flat-square&logo=clickhouse&logoColor=00ADD8)
-![S3](https://img.shields.io/badge/S3_Object_Storage-161B22?style=flat-square&logo=amazons3&logoColor=00ADD8)
-![NATS](https://img.shields.io/badge/NATS-161B22?style=flat-square)
-![JetStream](https://img.shields.io/badge/JetStream-161B22?style=flat-square)
-![STAN](https://img.shields.io/badge/NATS_Streaming-161B22?style=flat-square)
+<p>
+  <img width="42" src="./assets/icons/tarantool.svg" title="Tarantool" alt="Tarantool" />
+  <img width="42" src="./assets/icons/postgresql.svg" title="PostgreSQL" alt="PostgreSQL" />
+  <img width="42" src="./assets/icons/clickhouse.svg" title="ClickHouse" alt="ClickHouse" />
+  <img width="42" src="./assets/icons/s3.svg" title="S3 Object Storage" alt="S3" />
+  <img width="42" src="./assets/icons/nats.svg" title="NATS" alt="NATS" />
+  <img width="42" src="./assets/icons/jetstream.svg" title="NATS JetStream" alt="JetStream" />
+  <img width="42" src="./assets/icons/stan.svg" title="NATS Streaming" alt="STAN" />
+</p>
 
 **Infrastructure & DevOps**
 
-![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=00ADD8)
-![Debian](https://img.shields.io/badge/Debian-161B22?style=flat-square&logo=debian&logoColor=00ADD8)
-![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=00ADD8)
-![Docker Swarm](https://img.shields.io/badge/Docker_Swarm-161B22?style=flat-square&logo=docker&logoColor=00ADD8)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-161B22?style=flat-square&logo=kubernetes&logoColor=00ADD8)
-![Ansible](https://img.shields.io/badge/Ansible-161B22?style=flat-square&logo=ansible&logoColor=00ADD8)
-![NGINX](https://img.shields.io/badge/NGINX-161B22?style=flat-square&logo=nginx&logoColor=00ADD8)
-![Traefik](https://img.shields.io/badge/Traefik-161B22?style=flat-square&logo=traefikproxy&logoColor=00ADD8)
-![Portainer](https://img.shields.io/badge/Portainer-161B22?style=flat-square&logo=portainer&logoColor=00ADD8)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=00ADD8)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=00ADD8)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-161B22?style=flat-square&logo=gitlab&logoColor=00ADD8)
-![Jenkins](https://img.shields.io/badge/Jenkins-161B22?style=flat-square&logo=jenkins&logoColor=00ADD8)
-![Semaphore](https://img.shields.io/badge/Semaphore-161B22?style=flat-square)
-![SOPS](https://img.shields.io/badge/SOPS-161B22?style=flat-square)
+<p>
+  <img width="42" src="./assets/icons/linux.svg" title="Linux" alt="Linux" />
+  <img width="42" src="./assets/icons/debian.svg" title="Debian" alt="Debian" />
+  <img width="42" src="./assets/icons/docker.svg" title="Docker" alt="Docker" />
+  <img width="42" src="./assets/icons/docker-swarm.svg" title="Docker Swarm" alt="Docker Swarm" />
+  <img width="42" src="./assets/icons/kubernetes.svg" title="Kubernetes" alt="Kubernetes" />
+  <img width="42" src="./assets/icons/ansible.svg" title="Ansible" alt="Ansible" />
+  <img width="42" src="./assets/icons/nginx.svg" title="NGINX" alt="NGINX" />
+  <img width="42" src="./assets/icons/traefik.svg" title="Traefik" alt="Traefik" />
+  <img width="42" src="./assets/icons/portainer.svg" title="Portainer" alt="Portainer" />
+  <img width="42" src="./assets/icons/git.svg" title="Git" alt="Git" />
+  <img width="42" src="./assets/icons/github-actions.svg" title="GitHub Actions" alt="GitHub Actions" />
+  <img width="42" src="./assets/icons/gitlab-ci.svg" title="GitLab CI" alt="GitLab CI" />
+  <img width="42" src="./assets/icons/jenkins.svg" title="Jenkins" alt="Jenkins" />
+  <img width="42" src="./assets/icons/semaphore.svg" title="Semaphore" alt="Semaphore" />
+  <img width="42" src="./assets/icons/sops.svg" title="SOPS" alt="SOPS" />
+</p>
 
 **Observability & Performance**
 
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-161B22?style=flat-square&logo=opentelemetry&logoColor=00ADD8)
-![Prometheus](https://img.shields.io/badge/Prometheus-161B22?style=flat-square&logo=prometheus&logoColor=00ADD8)
-![Grafana](https://img.shields.io/badge/Grafana-161B22?style=flat-square&logo=grafana&logoColor=00ADD8)
-![pprof](https://img.shields.io/badge/pprof-161B22?style=flat-square&logo=go&logoColor=00ADD8)
-![Benchmarking](https://img.shields.io/badge/Benchmarking-161B22?style=flat-square)
-![Distributed Tracing](https://img.shields.io/badge/Distributed_Tracing-161B22?style=flat-square)
+<p>
+  <img width="42" src="./assets/icons/opentelemetry.svg" title="OpenTelemetry" alt="OpenTelemetry" />
+  <img width="42" src="./assets/icons/prometheus.svg" title="Prometheus" alt="Prometheus" />
+  <img width="42" src="./assets/icons/grafana.svg" title="Grafana" alt="Grafana" />
+  <img width="42" src="./assets/icons/pprof.svg" title="Go pprof" alt="pprof" />
+  <img width="42" src="./assets/icons/benchmarking.svg" title="Benchmarking" alt="Benchmarking" />
+  <img width="42" src="./assets/icons/distributed-tracing.svg" title="Distributed Tracing" alt="Distributed Tracing" />
+</p>
 
 **Machine Learning & Data Science**
 
-![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=00ADD8)
-![Pandas](https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=00ADD8)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=00ADD8)
-![Jupyter](https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=00ADD8)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-161B22?style=flat-square)
-![Google Colab](https://img.shields.io/badge/Google_Colab-161B22?style=flat-square&logo=googlecolab&logoColor=00ADD8)
+<p>
+  <img width="42" src="./assets/icons/numpy.svg" title="NumPy" alt="NumPy" />
+  <img width="42" src="./assets/icons/pandas.svg" title="Pandas" alt="Pandas" />
+  <img width="42" src="./assets/icons/scikit-learn.svg" title="Scikit-learn" alt="Scikit-learn" />
+  <img width="42" src="./assets/icons/jupyter.svg" title="Jupyter" alt="Jupyter" />
+  <img width="42" src="./assets/icons/matplotlib.svg" title="Matplotlib" alt="Matplotlib" />
+  <img width="42" src="./assets/icons/google-colab.svg" title="Google Colab" alt="Google Colab" />
+</p>
 
 **Homelab & Embedded**
 
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-161B22?style=flat-square&logo=raspberrypi&logoColor=00ADD8)
-![ESP32](https://img.shields.io/badge/ESP32_(Exploring)-161B22?style=flat-square&logo=espressif&logoColor=00ADD8)
-![WireGuard](https://img.shields.io/badge/WireGuard-161B22?style=flat-square&logo=wireguard&logoColor=00ADD8)
-![SSH](https://img.shields.io/badge/SSH-161B22?style=flat-square&logo=gnometerminal&logoColor=00ADD8)
+<p>
+  <img width="42" src="./assets/icons/raspberry-pi.svg" title="Raspberry Pi" alt="Raspberry Pi" />
+  <img width="42" src="./assets/icons/esp32.svg" title="ESP32 — Exploring" alt="ESP32" />
+</p>
 
 ## Achievements
 
-<p align="center">
-    <a href="https://github.com/s39f4lt?tab=achievements">
-        <img src="https://github-trophies.vercel.app/?username=s39f4lt&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=8&margin-h=8" alt="GitHub Trophies" />
-    </a>
-</p>
-
-<p align="center">
-    <img src="./metrics.achievements.svg" alt="GitHub Metrics Achievements" />
-</p>
-
-<p align="center">
-    <a href="https://app.hackthebox.com/users/1277305">
-        <img src="https://www.hackthebox.com/badge/image/1277305" alt="Hack The Box" />
-    </a>
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td colspan="2" align="center" valign="middle">
+      <a href="https://github.com/s39f4lt?tab=achievements">
+        <img width="650" src="https://github-trophies.vercel.app/?username=s39f4lt&theme=nord&no-frame=true&no-bg=true&rank=SSS,SS,S,A,B,C&column=5&margin-w=12&margin-h=8" alt="GitHub Trophies" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://leetcode.com/u/artemtulupov/">
+        <img width="340" src="https://leetcard.jacoblin.cool/artemtulupov?theme=dark&border=0&radius=6&colors=161b22,21262d,c9d1d9,8b949e,00add8,00add8,00add8,00add8" alt="LeetCode" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://www.codewars.com/users/s39f4lt">
+        <img width="310" src="https://www.codewars.com/users/s39f4lt/badges/large" alt="Codewars" />
+      </a>
+      <br />
+      <a href="https://app.hackthebox.com/users/1277305">
+        <img width="310" src="https://www.hackthebox.com/badge/image/1277305" alt="Hack The Box" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="middle">
+      <a href="https://holopin.io/@s39f4lt">
+        <img width="650" src="https://holopin.me/s39f4lt" alt="Holopin Badge Collection" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="middle">
+      <a href="https://www.kaggle.com/tulupovartem">
+        <img src="https://img.shields.io/badge/Kaggle-161B22?style=flat-square&logo=kaggle&logoColor=20BEFF" alt="Kaggle" />
+      </a>
+      <a href="https://tryhackme.com/">
+        <img src="https://img.shields.io/badge/TryHackMe-161B22?style=flat-square&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" />
+      </a>
+      <a href="https://exercism.org/">
+        <img src="https://img.shields.io/badge/Exercism-161B22?style=flat-square&logo=exercism&logoColor=9B8AFB" alt="Exercism" />
+      </a>
+      <a href="https://www.hackerrank.com/">
+        <img src="https://img.shields.io/badge/HackerRank-161B22?style=flat-square&logo=hackerrank&logoColor=00EA64" alt="HackerRank" />
+      </a>
+      <br />
+      <a href="https://huggingface.co/">
+        <img src="https://img.shields.io/badge/Hugging_Face-161B22?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <!--
-Add personal achievement cards here:
+GitHub Metrics: enable after fixing the workflow.
+Insert a new row inside the achievements table.
 
-Holopin:
-[![Holopin](https://holopin.me/USERNAME)](https://holopin.io/@USERNAME)
-
-LeetCode:
-[![LeetCode](https://leetcard.jacoblin.cool/USERNAME?theme=dark)](https://leetcode.com/u/USERNAME/)
-
-Codewars:
-[![Codewars](https://www.codewars.com/users/USERNAME/badges/large)](https://www.codewars.com/users/USERNAME)
-
-TryHackMe:
-Add the personal badge from the profile.
-
-Kaggle:
-Add personal profile and achievements.
-
-Credly:
-Add earned certification badges.
+<tr>
+  <td colspan="2" align="center">
+    <img width="650" src="./metrics.achievements.svg" alt="GitHub Metrics Achievements" />
+  </td>
+</tr>
 -->
 
-<details>
-<summary>Achievement Platforms</summary>
-
-<br/>
-
-**Cybersecurity**
-
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-161B22?style=flat-square&logo=tryhackme&logoColor=00ADD8)](https://tryhackme.com/)
-[![PortSwigger](https://img.shields.io/badge/PortSwigger-161B22?style=flat-square&logoColor=00ADD8)](https://portswigger.net/web-security)
-
-**Coding Challenges**
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-161B22?style=flat-square&logo=leetcode&logoColor=00ADD8)](https://leetcode.com/)
-[![Codewars](https://img.shields.io/badge/Codewars-161B22?style=flat-square&logo=codewars&logoColor=00ADD8)](https://www.codewars.com/)
-[![Exercism](https://img.shields.io/badge/Exercism-161B22?style=flat-square&logo=exercism&logoColor=00ADD8)](https://exercism.org/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-161B22?style=flat-square&logo=hackerrank&logoColor=00ADD8)](https://www.hackerrank.com/)
-
-**Machine Learning**
-
-[![Kaggle](https://img.shields.io/badge/Kaggle-161B22?style=flat-square&logo=kaggle&logoColor=00ADD8)](https://www.kaggle.com/)
-[![Hugging Face](https://img.shields.io/badge/Hugging_Face-161B22?style=flat-square&logo=huggingface&logoColor=00ADD8)](https://huggingface.co/)
-
-**Certifications & Digital Badges**
-
-[![Holopin](https://img.shields.io/badge/Holopin-161B22?style=flat-square)](https://www.holopin.io/)
-[![Credly](https://img.shields.io/badge/Credly-161B22?style=flat-square&logo=credly&logoColor=00ADD8)](https://www.credly.com/)
-[![Google Cloud](https://img.shields.io/badge/Google_Cloud-161B22?style=flat-square&logo=googlecloud&logoColor=00ADD8)](https://www.cloudskillsboost.google/)
-[![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-161B22?style=flat-square)](https://learn.microsoft.com/)
-[![Cisco](https://img.shields.io/badge/Cisco-161B22?style=flat-square&logo=cisco&logoColor=00ADD8)](https://www.netacad.com/)
-
-</details>
+<!--
+Future achievements:
+- TryHackMe personal badge
+- Kaggle achievements
+- Credly certifications
+-->
 
 ## GitHub Activity
 
-<p align="center">
-    <img width="98%" src="https://streak-stats.demolab.com?user=s39f4lt&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=s39f4lt&theme=github_dark" alt="GitHub Statistics" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=s39f4lt&theme=github_dark" alt="Languages" />
-</p>
-
-<p align="center">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=s39f4lt&bg_color=0d1117&color=c9d1d9&line=00add8&point=00add8&area=true&hide_border=true&hide_title=true" alt="Contribution Activity" />
-</p>
-
-<!-- Enable after running pacman.yml
-<p align="center">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s39f4lt/s39f4lt/output/pacman-contribution-graph-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/s39f4lt/s39f4lt/output/pacman-contribution-graph.svg" />
-        <img width="98%" alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/s39f4lt/s39f4lt/output/pacman-contribution-graph.svg" />
-    </picture>
-</p>
--->
-
-<!-- Enable after running 3d-contributions.yml
-<details>
-<summary>3D Contribution Graph</summary>
-
-<p align="center">
-    <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" />
-</p>
-
-</details>
--->
+<table align="center" width="100%">
+  <tr>
+    <td colspan="2" align="center" valign="middle">
+      <img width="650" src="https://streak-stats.demolab.com?user=s39f4lt&theme=github-dark-blue&hide_border=true&background=00000000&stroke=30363D&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8&sideNums=00ADD8&currStreakNum=00ADD8&sideLabels=C9D1D9&dates=8B949E&card_width=650&card_height=180" alt="GitHub Streak" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img width="325" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=s39f4lt&theme=github_dark" alt="GitHub Statistics" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img width="325" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=s39f4lt&theme=github_dark" alt="Top Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="middle">
+      <img width="650" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=s39f4lt&theme=github_dark" alt="Contribution History" />
+    </td>
+  </tr>
+</table>
 
 ## Education
 
@@ -226,25 +225,15 @@ Add earned certification badges.
 
 ## Beyond Engineering
 
-![Photography](https://img.shields.io/badge/Photography-161B22?style=flat-square&logo=nikon&logoColor=00ADD8)
-![Specialty Coffee](https://img.shields.io/badge/Specialty_Coffee-161B22?style=flat-square&logo=buymeacoffee&logoColor=00ADD8)
-![Homelab](https://img.shields.io/badge/Homelab-161B22?style=flat-square&logo=raspberrypi&logoColor=00ADD8)
-![Travelling](https://img.shields.io/badge/Travelling-161B22?style=flat-square&logo=googlemaps&logoColor=00ADD8)
-![Gaming](https://img.shields.io/badge/Gaming-161B22?style=flat-square&logo=xbox&logoColor=00ADD8)
+![Photography](https://img.shields.io/badge/Photography-161B22?style=flat-square&logo=nikon&logoColor=FFE100)
+![Specialty Coffee](https://img.shields.io/badge/Specialty_Coffee-161B22?style=flat-square&logo=buymeacoffee&logoColor=D4A574)
+![Homelab](https://img.shields.io/badge/Homelab-161B22?style=flat-square&logo=raspberrypi&logoColor=C51A4A)
+![Travelling](https://img.shields.io/badge/Travelling-161B22?style=flat-square&logo=googlemaps&logoColor=4285F4)
+![Gaming](https://img.shields.io/badge/Gaming-161B22?style=flat-square&logo=xbox&logoColor=76B900)
 
 ## Connect
 
-<p align="center">
-    <a href="https://www.linkedin.com/in/tulupov-art-v">
-        <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=00ADD8" alt="LinkedIn" />
-    </a>
-    <a href="https://t.me/tulupovartem">
-        <img src="https://img.shields.io/badge/Telegram-161B22?style=flat-square&logo=telegram&logoColor=00ADD8" alt="Telegram" />
-    </a>
-    <a href="mailto:tulupov.art.v@gmail.com">
-        <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=00ADD8" alt="Email" />
-    </a>
-    <a href="https://www.reddit.com/user/t1mmik">
-        <img src="https://img.shields.io/badge/Reddit-161B22?style=flat-square&logo=reddit&logoColor=00ADD8" alt="Reddit" />
-    </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/tulupov-art-v)
+[![Telegram](https://img.shields.io/badge/Telegram-161B22?style=flat-square&logo=telegram&logoColor=26A5E4)](https://t.me/tulupovartem)
+[![Email](https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:tulupov.art.v@gmail.com)
+[![Reddit](https://img.shields.io/badge/Reddit-161B22?style=flat-square&logo=reddit&logoColor=FF4500)](https://www.reddit.com/user/t1mmik)
